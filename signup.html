@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="auth.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="index.html" class="btn btn-secondary home-btn"> Back to Home</a>
+    <div class="auth-page">
+        <main class="auth-container">
+            <div class="auth-header">
+                <img src="./assets/stackly-logo.webp" alt="Stackly" class="auth-logo">
+                <h1 class="auth-title">Create Account</h1>
+                <p class="auth-subtitle">Join our community of mindful shoppers</p>
+            </div>
+
+            <form class="auth-form" id="signupForm">
+                <div class="role-selector">
+                    <div class="role-title">Choose Your Role</div>
+                    <div class="role-grid">
+                        <div class="role-card active" data-role="customer">
+                            <span class="role-icon material-icons">person</span>
+                            <span class="role-label">Customer</span>
+                        </div>
+                        <div class="role-card" data-role="admin">
+                            <span class="role-icon material-icons">admin_panel_settings</span>
+                            <span class="role-label">Admin</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="form-group empty">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" name="name" required>
+                </div>
+                <div class="form-group empty">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" name="email" required>
+                </div>
+                <div class="form-group empty">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" name="password" required minlength="6">
+                </div>
+                <div class="form-group empty">
+                    <label for="signupConfirmPassword">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword" name="confirmPassword" required>
+                </div>
+
+                <div class="auth-message message-error" id="signupError"></div>
+                <div class="auth-message message-success" id="signupSuccess"></div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label class="checkbox-group">
+                        <input type="checkbox" id="terms" required>
+                        <span class="checkmark"></span>
+                        I agree to the <a href="404page.html" class="auth-link">Terms of Service</a> and <a
+                            href="404page.html" class="auth-link">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="auth-submit">
+                    <span class="loading-spinner" style="display: none;"></span>
+                    Create Account
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Already have an account? <a href="login.html" class="auth-link">Sign in</a></p>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

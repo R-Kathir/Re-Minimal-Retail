@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dashboard-page">
+    <div class="standard-admin-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="brand-logo">
+                    <img src="./assets/stackly-logo.webp" alt="Logo" class="logo">
+                </div>
+            </div>
+
+            <div class="sidebar-menu">
+                <span class="menu-label">My Account</span>
+                <a href="#" class="menu-item active" data-target="view-overview">
+                    <span class="material-icons">space_dashboard</span> Overview
+                </a>
+                <a href="#" class="menu-item" data-target="view-my-orders">
+                    <span class="material-icons">local_shipping</span> My Orders
+                </a>
+                <a href="#" class="menu-item" data-target="view-rewards">
+                    <span class="material-icons">stars</span> Reward Points
+                </a>
+
+                <span class="menu-label">Preferences</span>
+                <a href="#" class="menu-item" data-target="view-settings">
+                    <span class="material-icons">settings</span> Account Settings
+                </a>
+                <a href="login.html" class="menu-item text-red">
+                    <span class="material-icons">logout</span> Sign Out
+                </a>
+            </div>
+        </aside>
+
+        <div class="main-wrapper">
+
+            <header class="top-navbar">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle Menu">
+                        <span class="material-icons">menu</span>
+                    </button>
+                    <a href="index.html" class="btn-ghost">Back to Home</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="404page.html" class="icon-btn">
+                        <span class="material-icons">notifications</span>
+                    </a>
+                    <div class="user-profile">
+                        <span class="material-icons avatar">account_circle</span>
+                        <div class="user-info">
+                            <span class="user-name" id="user-name">Alex Carter</span>
+                            <span class="user-role">Member</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-area">
+
+                <div id="view-overview" class="content-view active">
+                    <div class="page-header">
+                        <h1 class="page-title">Welcome back, Sarah!</h1>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Available Store Credit</span>
+                                <span class="material-icons text-green">account_balance_wallet</span>
+                            </div>
+                            <h2 class="metric-value">$125.00</h2>
+                            <div class="metric-trend text-muted">
+                                Never expires
+                            </div>
+                        </div>
+
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Reward Points</span>
+                                <span class="material-icons text-purple">stars</span>
+                            </div>
+                            <h2 class="metric-value">850</h2>
+                            <div class="metric-trend text-blue">
+                                150 points away from Platinum
+                            </div>
+                        </div>
+
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Total Orders</span>
+                                <span class="material-icons text-blue">shopping_bag</span>
+                            </div>
+                            <h2 class="metric-value">14</h2>
+                            <div class="metric-trend text-green">
+                                2 orders currently in transit
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="complex-grid">
+
+                        <div class="rich-card flex-2">
+                            <div class="card-header">
+                                <h3 class="card-title">Loyalty Status: Gold Tier</h3>
+                                <a href="404page.html" class="btn-text">View Benefits</a>
+                            </div>
+                            <div style="padding: 1rem 0;">
+                                <div
+                                    style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.875rem; font-weight: 500;">
+                                    <span>Gold Tier</span>
+                                    <span class="text-purple">Platinum Tier</span>
+                                </div>
+                                <div class="progress-track"
+                                    style="height: 12px; background-color: var(--admin-border);">
+                                    <div class="progress-fill fill-purple" style="width: 85%;"></div>
+                                </div>
+                                <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin-top: 1rem;">
+                                    Earn 150 more points by Dec 31 to unlock free expedited shipping and early access to
+                                    drops.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="rich-card flex-1">
+                            <div class="card-header">
+                                <h3 class="card-title">Quick Links</h3>
+                            </div>
+                            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                                <a href="404page.html" class="btn btn-outline"
+                                    style="width: 100%; justify-content: center;">Track
+                                    Latest
+                                    Order</a>
+                                <a href="404page.html" class="btn btn-outline"
+                                    style="width: 100%; justify-content: center;">Start a
+                                    Return</a>
+                                <a href="404page.html" class="btn btn-primary"
+                                    style="width: 100%; justify-content: center;">Shop New
+                                    Arrivals</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div id="view-my-orders" class="content-view">
+                    <div class="page-header">
+                        <h1 class="page-title">Order History</h1>
+                    </div>
+
+                    <div class="rich-card table-card">
+                        <div class="table-toolbar">
+                            <div class="filter-tabs">
+                                <a href="404page.html" class="tab-btn active">All Orders</a>
+                                <a href="404page.html" class="tab-btn">In Transit</a>
+                                <a href="404page.html" class="tab-btn">Delivered</a>
+                                <a href="404page.html" class="tab-btn">Returns</a>
+                            </div>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Order #</th>
+                                        <th>Date</th>
+                                        <th>Items</th>
+                                        <th>Total</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>#1045</strong></td>
+                                        <td>Apr 5, 2026</td>
+                                        <td>Minimalist Ceramic Mug + 1 more</td>
+                                        <td>$130.00</td>
+                                        <td><span class="badge badge-warning">Processing</span></td>
+                                        <td><a href="404page.html" class="btn btn-outline">Track</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#0982</strong></td>
+                                        <td>Mar 12, 2026</td>
+                                        <td>Washed Linen Sofa</td>
+                                        <td>$1,200.00</td>
+                                        <td><span class="badge badge-blue">Delivered</span></td>
+                                        <td><a href="404page.html" class="btn btn-outline">View Invoice</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>#0844</strong></td>
+                                        <td>Jan 28, 2026</td>
+                                        <td>Oak Wood Coasters</td>
+                                        <td>$45.00</td>
+                                        <td><span class="badge badge-blue">Delivered</span></td>
+                                        <td><a href="404page.html" class="btn btn-outline">View Invoice</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div id="view-rewards" class="content-view">
+
+                    <div class="page-header">
+                        <h1 class="page-title">Reward Points</h1>
+                        <a href="404page.html" class="btn btn-primary"><span class="material-icons">redeem</span> Redeem
+                            Points</a>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="rich-card metric-card"
+                            style="background: linear-gradient(135deg, var(--admin-bg-sidebar) 0%, #0F172A 100%); color: white;">
+                            <div class="metric-header">
+                                <span class="metric-title" style="color: #CBD5E1;">Current Balance</span>
+                                <span class="material-icons" style="color: #FBBF24;">stars</span>
+                            </div>
+                            <h2 class="metric-value" style="color: white;">850 <span
+                                    style="font-size: 1rem; font-weight: 500; color: #94A3B8;">pts</span></h2>
+                            <div class="metric-trend" style="color: #CBD5E1;">
+                                Equals $8.50 in store credit
+                            </div>
+                        </div>
+
+                        <div class="rich-card flex-2" style="grid-column: span 2;">
+                            <div class="card-header">
+                                <h3 class="card-title">Gold Tier Status</h3>
+                                <span class="badge badge-purple">150 pts to Platinum</span>
+                            </div>
+                            <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin-top: 0;">Unlock free
+                                expedited shipping and exclusive drops.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <div
+                                    style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.75rem; font-weight: 600; color: var(--admin-text-muted);">
+                                    <span>0 pts</span>
+                                    <span>1000 pts</span>
+                                </div>
+                                <div class="progress-track"
+                                    style="height: 12px; background-color: var(--admin-border);">
+                                    <div class="progress-fill fill-purple" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="section-heading" style="margin: 2rem 0 1rem 0;">Ways to Earn</h3>
+                    <div class="metrics-grid">
+                        <div class="rich-card action-card">
+                            <span class="material-icons text-blue"
+                                style="font-size: 2rem; margin-bottom: 1rem;">person_add</span>
+                            <h4 style="margin: 0 0 0.5rem 0;">Refer a Friend</h4>
+                            <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin: 0 0 1.5rem 0;">Give
+                                $10, get 500 points.</p>
+                            <a href="404page.html" class="btn btn-outline"
+                                style="width: 100%; justify-content: center;">Copy
+                                Link</a>
+                        </div>
+
+                        <div class="rich-card action-card">
+                            <span class="material-icons text-purple"
+                                style="font-size: 2rem; margin-bottom: 1rem;">rate_review</span>
+                            <h4 style="margin: 0 0 0.5rem 0;">Leave a Review</h4>
+                            <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin: 0 0 1.5rem 0;">Earn
+                                50 points per review.</p>
+                            <a href="404page.html" class="btn btn-outline"
+                                style="width: 100%; justify-content: center;">Review
+                                Purchases</a>
+                        </div>
+
+                        <div class="rich-card action-card">
+                            <span class="material-icons text-orange"
+                                style="font-size: 2rem; margin-bottom: 1rem;">cake</span>
+                            <h4 style="margin: 0 0 0.5rem 0;">Birthday Bonus</h4>
+                            <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin: 0 0 1.5rem 0;">Get
+                                200 points on your day.</p>
+                            <a href="404page.html" class="btn btn-outline" style="width: 100%; justify-content: center;"
+                                disabled>Entered</a>
+                        </div>
+                    </div>
+
+                    <div class="rich-card table-card" style="margin-top: 2rem;">
+                        <div class="table-toolbar">
+                            <h3 class="card-title" style="margin: 0;">Points History</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Activity</th>
+                                        <th>Status</th>
+                                        <th style="text-align: right;">Points</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Apr 5, 2026</td>
+                                        <td>Purchase: Order #1045</td>
+                                        <td><span class="badge badge-warning">Pending</span></td>
+                                        <td style="text-align: right; font-weight: 600;" class="text-green">+130</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mar 15, 2026</td>
+                                        <td>Product Review: Washed Linen Sofa</td>
+                                        <td><span class="badge badge-success">Approved</span></td>
+                                        <td style="text-align: right; font-weight: 600;" class="text-green">+50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Jan 28, 2026</td>
+                                        <td>Redeemed: $10 Off Coupon</td>
+                                        <td><span class="badge badge-blue">Applied</span></td>
+                                        <td style="text-align: right; font-weight: 600;" class="text-red">-1000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+                <div id="view-settings" class="content-view">
+
+                    <div class="page-header">
+                        <h1 class="page-title">Account Settings</h1>
+                        <a href="404page.html" class="btn btn-primary">Save Changes</a>
+                    </div>
+
+                    <div class="complex-grid" style="align-items: start;">
+
+                        <div class="flex-2" style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+                            <div class="rich-card">
+                                <div class="card-header border-bottom"
+                                    style="margin-bottom: 1.5rem; padding-bottom: 1rem;">
+                                    <h3 class="card-title">Personal Information</h3>
+                                </div>
+
+                                <div style="display: flex; gap: 1.5rem; margin-bottom: 2rem; align-items: center;">
+                                    <img src="./assets/review4.webp" alt="Profile" class="avatar"
+                                        style="width: 80px; height: 80px;">
+                                    <div>
+                                        <a href="404page.html" class="btn btn-outline"
+                                            style="margin-bottom: 0.5rem;">Change
+                                            Avatar</a>
+                                        <p style="font-size: 0.75rem; color: var(--admin-text-muted); margin: 0;">JPG,
+                                            GIF or PNG. Max size of 2MB.</p>
+                                    </div>
+                                </div>
+
+                                <form class="settings-form">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label class="form-label">First Name</label>
+                                            <input type="text" class="form-input" value="Sarah">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Last Name</label>
+                                            <input type="text" class="form-input" value="Jenkins">
+                                        </div>
+                                    </div>
+                                    <div class="form-group" style="cursor: not-allowed;">
+                                        <label class="form-label">Email Address</label>
+                                        <input type="email" class="form-input" id="input-mail"
+                                            style="cursor: not-allowed;" disabled readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Phone Number</label>
+                                        <input type="number" class="form-input" placeholder="+1 (555) 000-0000">
+                                    </div>
+                                </form>
+                            </div>
+
+                            <div class="rich-card">
+                                <div class="card-header border-bottom"
+                                    style="margin-bottom: 1.5rem; padding-bottom: 1rem;">
+                                    <h3 class="card-title">Security</h3>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <div>
+                                        <h4 style="margin: 0 0 0.25rem 0; font-weight: 500;">Password</h4>
+                                        <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin: 0;">Last
+                                            changed 3 months ago.</p>
+                                    </div>
+                                    <a href="404page.html" class="btn btn-outline">Update Password</a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="flex-1" style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+                            <div class="rich-card">
+                                <div class="card-header border-bottom"
+                                    style="margin-bottom: 1.5rem; padding-bottom: 1rem;">
+                                    <h3 class="card-title">Notifications</h3>
+                                </div>
+
+                                <div class="toggle-group">
+                                    <div class="toggle-row">
+                                        <div>
+                                            <span class="toggle-label">Order Updates</span>
+                                            <span class="toggle-desc">Email notifications for shipping.</span>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+
+                                    <div class="toggle-row">
+                                        <div>
+                                            <span class="toggle-label">Promotions</span>
+                                            <span class="toggle-desc">Sales, new drops, and rewards.</span>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox">
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+
+                                    <div class="toggle-row">
+                                        <div>
+                                            <span class="toggle-label">SMS Alerts</span>
+                                            <span class="toggle-desc">Text messages for delivery drops.</span>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="rich-card" style="border: 1px solid var(--admin-danger);">
+                                <div class="card-header border-bottom"
+                                    style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-color: #FEE2E2;">
+                                    <h3 class="card-title text-red">Danger Zone</h3>
+                                </div>
+                                <p style="font-size: 0.875rem; color: var(--admin-text-muted); margin-bottom: 1rem;">
+                                    Once you delete your account, there is no going back. Please be certain.
+                                </p>
+                                <a href="404page.html" class="btn btn-outline"
+                                    style="color: var(--admin-danger); border-color: var(--admin-danger); width: 100%; justify-content: center;">Delete
+                                    Account</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+    <script>
+        const inputMail = sessionStorage.getItem("userMail");
+        document.getElementById('input-mail').value = inputMail || "noMail@user.com";
+    </script>
+</body>
+
+</html>

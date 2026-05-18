@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dashboard-page">
+    <div class="standard-admin-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="brand-logo">
+                    <img src="./assets/stackly-logo.webp" alt="Logo" class="logo">
+                </a>
+            </div>
+
+            <div class="sidebar-menu">
+                <span class="menu-label">Main Menu</span>
+                <a href="#" class="menu-item active" data-target="view-dashboard">
+                    <span class="material-icons">space_dashboard</span> Dashboard
+                </a>
+                <a href="#" class="menu-item" data-target="view-orders">
+                    <span class="material-icons">shopping_cart</span> Orders
+                    <span class="badge badge-primary">12</span>
+                </a>
+                <a href="#" class="menu-item" data-target="view-products">
+                    <span class="material-icons">inventory_2</span> Products
+                </a>
+                <a href="#" class="menu-item" data-target="view-customers">
+                    <span class="material-icons">people</span> Customers
+                </a>
+                <span class="menu-label">Actions</span>
+                <a href="login.html" class="menu-item">
+                    <span class="material-icons">logout</span> Log out
+                </a>
+            </div>
+        </aside>
+
+        <div class="main-wrapper">
+
+            <header class="top-navbar">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle Menu">
+                        <span class="material-icons">menu</span>
+                    </button>
+
+                    <a href="index.html" class="btn btn-primary">Back to Home</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="404page.html" class="icon-btn">
+                        <span class="material-icons">notifications</span>
+                        <span class="notification-dot"></span>
+                    </a>
+                    <div class="user-profile">
+                        <span class="material-icons avatar">account_circle</span>
+                        <div class="user-info">
+                            <span class="user-name" id="user-name">Alex Carter</span>
+                            <span class="user-role">Super Admin</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div id="view-dashboard" class="content-view active">
+                <div class="content-area">
+                    <div class="page-header">
+                        <h1 class="page-title">Overview</h1>
+                        <div class="date-filter">
+                            <span class="material-icons">calendar_today</span>
+                            <span>Last 30 Days</span>
+                            <span class="material-icons">expand_more</span>
+                        </div>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Total Revenue</span>
+                                <span class="material-icons text-blue">payments</span>
+                            </div>
+                            <h2 class="metric-value">$24,500</h2>
+                            <div class="metric-trend text-green">
+                                <span class="material-icons">trending_up</span> +12.5% from last month
+                            </div>
+                        </div>
+
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Active Orders</span>
+                                <span class="material-icons text-purple">local_shipping</span>
+                            </div>
+                            <h2 class="metric-value">142</h2>
+                            <div class="metric-trend text-green">
+                                <span class="material-icons">trending_up</span> +5.2% from last month
+                            </div>
+                        </div>
+
+                        <div class="rich-card metric-card">
+                            <div class="metric-header">
+                                <span class="metric-title">Return Rate</span>
+                                <span class="material-icons text-orange">keyboard_return</span>
+                            </div>
+                            <h2 class="metric-value">2.4%</h2>
+                            <div class="metric-trend text-red">
+                                <span class="material-icons">trending_down</span> -0.8% from last month
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="complex-grid">
+
+                        <div class="rich-card flex-2">
+                            <div class="card-header">
+                                <h3 class="card-title">Top Selling Products</h3>
+                                <a href="404page.html" class="btn-text">View All</button>
+                            </div>
+                            <div class="product-list">
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <span>Minimalist Ceramic Mug</span>
+                                        <span>$1,240</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-blue" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <span>Linen Throw Blanket</span>
+                                        <span>$980</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-purple" style="width: 65%;"></div>
+                                    </div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-info">
+                                        <span>Oak Wood Coasters</span>
+                                        <span>$450</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-orange" style="width: 35%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rich-card flex-1">
+                            <div class="card-header">
+                                <h3 class="card-title">Recent Activity</h3>
+                            </div>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-marker bg-green"></div>
+                                    <div class="timeline-content">
+                                        <p><strong>Order #1045</strong> was delivered.</p>
+                                        <span class="time">10 mins ago</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker bg-blue"></div>
+                                    <div class="timeline-content">
+                                        <p><strong>New Customer</strong> Sarah J. registered.</p>
+                                        <span class="time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker bg-orange"></div>
+                                    <div class="timeline-content">
+                                        <p><strong>Low Stock:</strong> Ceramic Mug (2 left).</p>
+                                        <span class="time">5 hours ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="view-orders" class="content-view">
+                <div class="page-header">
+                    <h1 class="page-title">Orders</h1>
+                    <div class="header-actions">
+                        <a href="404page.html" class="btn btn-outline"><span class="material-icons">download</span>
+                            Export
+                            CSV</a>
+                        <a href="404page.html" class="btn btn-primary"><span class="material-icons">add</span> Create
+                            Order</a>
+                    </div>
+                </div>
+
+                <div class="rich-card table-card">
+                    <div class="table-toolbar">
+                        <div class="search-bar border-search">
+                            <span class="material-icons">search</span>
+                            <input type="text" placeholder="Search order ID or customer...">
+                        </div>
+
+                        <div class="filter-group">
+                            <select class="filter-select">
+                                <option>All Statuses</option>
+                                <option>Pending</option>
+                                <option>Processing</option>
+                                <option>Shipped</option>
+                                <option>Delivered</option>
+                            </select>
+                            <select class="filter-select">
+                                <option>Last 30 Days</option>
+                                <option>This Week</option>
+                                <option>All Time</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox" class="row-checkbox"></th>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Total</th>
+                                    <th>Payment</th>
+                                    <th>Fulfillment</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td><strong>#1045</strong></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <span class="user-name">Sarah Jenkins</span>
+                                            <span class="user-email">sarah.j@example.com</span>
+                                        </div>
+                                    </td>
+                                    <td>Apr 5, 2026</td>
+                                    <td>$1,350.00</td>
+                                    <td><span class="badge badge-success">Paid</span></td>
+                                    <td><span class="badge badge-warning">Processing</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td><strong>#1044</strong></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <span class="user-name">Marcus Reed</span>
+                                            <span class="user-email">m.reed@example.com</span>
+                                        </div>
+                                    </td>
+                                    <td>Apr 4, 2026</td>
+                                    <td>$45.00</td>
+                                    <td><span class="badge badge-success">Paid</span></td>
+                                    <td><span class="badge badge-blue">Shipped</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td><strong>#1043</strong></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <span class="user-name">Elena Costa</span>
+                                            <span class="user-email">elena.c@example.com</span>
+                                        </div>
+                                    </td>
+                                    <td>Apr 2, 2026</td>
+                                    <td>$210.00</td>
+                                    <td><span class="badge badge-danger">Failed</span></td>
+                                    <td><span class="badge badge-gray">Unfulfilled</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="pagination-footer">
+                        <span class="pagination-info">Showing 1 to 10 of 142 entries</span>
+                        <div class="pagination-controls">
+                            <a href="404page.html" class="btn-page disabled">Previous</a>
+                            <a href="404page.html" class="btn-page active">1</a>
+                            <a href="404page.html" class="btn-page">2</a>
+                            <a href="404page.html" class="btn-page">3</a>
+                            <a href="404page.html" class="btn-page">Next</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="view-products" class="content-view">
+                <div class="page-header">
+                    <h1 class="page-title">Products</h1>
+                    <a href="404page.html" class="btn btn-primary"><span class="material-icons">add</span> Add
+                        Product</a>
+                </div>
+
+                <div class="rich-card table-card">
+                    <div class="table-toolbar">
+                        <div class="filter-tabs">
+                            <a href="404page.html" class="tab-btn active">All Products</a>
+                            <a href="404page.html" class="tab-btn">Active</a>
+                            <a href="404page.html" class="tab-btn">Drafts</a>
+                            <a href="404page.html" class="tab-btn text-red">Out of Stock</a>
+                        </div>
+
+                        <div class="filter-group">
+                            <select class="filter-select">
+                                <option>All Categories</option>
+                                <option>Living</option>
+                                <option>Apparel</option>
+                                <option>Ceramics</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox" class="row-checkbox"></th>
+                                    <th>Product</th>
+                                    <th>SKU</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Inventory</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="product-cell">
+                                            <img src="./assets/featured1.webp" alt="Ceramic Mug" class="product-thumb">
+                                            <span class="product-name">Minimalist Ceramic Mug</span>
+                                        </div>
+                                    </td>
+                                    <td>CER-001</td>
+                                    <td>Ceramics</td>
+                                    <td>$45.00</td>
+                                    <td><span class="status-dot dot-green"></span> 142 in stock</td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">edit</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="product-cell">
+                                            <img src="./assets/featured11.webp" alt="Linen Shirt" class="product-thumb">
+                                            <span class="product-name">Washed Linen Lounge Shirt</span>
+                                        </div>
+                                    </td>
+                                    <td>APP-042</td>
+                                    <td>Apparel</td>
+                                    <td>$85.00</td>
+                                    <td><span class="status-dot dot-orange"></span> 3 in stock</td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">edit</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="product-cell">
+                                            <img src="./assets/featured33.webp" alt="Oak Table" class="product-thumb">
+                                            <span class="product-name">Solid Oak Dining Table</span>
+                                        </div>
+                                    </td>
+                                    <td>FURN-012</td>
+                                    <td>Living</td>
+                                    <td>$1,200.00</td>
+                                    <td><span class="status-dot dot-red"></span> Out of stock</td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">edit</span></a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div id="view-customers" class="content-view">
+
+                <div class="page-header">
+                    <h1 class="page-title">Customers</h1>
+                    <div class="header-actions">
+                        <a href="404page.html" class="btn btn-outline"><span
+                                class="material-icons">cloud_download</span>
+                            Export</a>
+                        <a href="404page.html" class="btn btn-primary"><span class="material-icons">person_add</span>
+                            Add
+                            Customer</a>
+                    </div>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="rich-card metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Total Customers</span>
+                            <span class="material-icons text-blue">group</span>
+                        </div>
+                        <h2 class="metric-value">2,845</h2>
+                        <div class="metric-trend text-green">
+                            <span class="material-icons">trending_up</span> +124 this month
+                        </div>
+                    </div>
+                    <div class="rich-card metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Active (30 Days)</span>
+                            <span class="material-icons text-green">how_to_reg</span>
+                        </div>
+                        <h2 class="metric-value">842</h2>
+                        <div class="metric-trend text-green">
+                            <span class="material-icons">trending_up</span> +12% vs last month
+                        </div>
+                    </div>
+                    <div class="rich-card metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Avg. Lifetime Value</span>
+                            <span class="material-icons text-purple">diamond</span>
+                        </div>
+                        <h2 class="metric-value">$345.50</h2>
+                        <div class="metric-trend text-green">
+                            <span class="material-icons">trending_up</span> +$12.50 vs last year
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rich-card table-card">
+                    <div class="table-toolbar">
+                        <div class="search-bar border-search">
+                            <span class="material-icons">search</span>
+                            <input type="text" placeholder="Search name, email, or phone...">
+                        </div>
+
+                        <div class="filter-group">
+                            <select class="filter-select">
+                                <option>All Segments</option>
+                                <option>VIP</option>
+                                <option>Returning</option>
+                                <option>New</option>
+                                <option>At Risk</option>
+                            </select>
+                            <a href="404page.html" class="btn btn-outline"><span
+                                    class="material-icons">filter_list</span> More
+                                Filters</a>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox" class="row-checkbox"></th>
+                                    <th>Customer</th>
+                                    <th>Location</th>
+                                    <th>Orders</th>
+                                    <th>Total Spent</th>
+                                    <th>Segment</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="user-cell table-avatar-cell">
+                                            <img src="./assets/review1.webp" alt="Sarah Jenkins"
+                                                class="avatar avatar-sm">
+                                            <div class="user-info-stack">
+                                                <span class="user-name">Sarah Jenkins</span>
+                                                <span class="user-email">sarah.j@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>New York, NY</td>
+                                    <td>14</td>
+                                    <td>$3,250.00</td>
+                                    <td><span class="badge badge-purple"><span
+                                                class="material-icons badge-icon">star</span> VIP</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="user-cell table-avatar-cell">
+                                            <img src="./assets/review3.webp" alt="Marcus Reed" class="avatar avatar-sm">
+                                            <div class="user-info-stack">
+                                                <span class="user-name">Marcus Reed</span>
+                                                <span class="user-email">m.reed@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Austin, TX</td>
+                                    <td>2</td>
+                                    <td>$185.00</td>
+                                    <td><span class="badge badge-blue">Returning</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="user-cell table-avatar-cell">
+                                            <div class="avatar-placeholder bg-orange">EC</div>
+                                            <div class="user-info-stack">
+                                                <span class="user-name">Elena Costa</span>
+                                                <span class="user-email">elena.c@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Miami, FL</td>
+                                    <td>1</td>
+                                    <td>$45.00</td>
+                                    <td><span class="badge badge-success">New</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" class="row-checkbox"></td>
+                                    <td>
+                                        <div class="user-cell table-avatar-cell">
+                                            <img src="./assets/review2.webp" alt="David Chen" class="avatar avatar-sm">
+                                            <div class="user-info-stack">
+                                                <span class="user-name">David Chen</span>
+                                                <span class="user-email">d.chen@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Seattle, WA</td>
+                                    <td>5</td>
+                                    <td>$890.00</td>
+                                    <td><span class="badge badge-danger">At Risk</span></td>
+                                    <td><a href="404page.html" class="icon-btn"><span
+                                                class="material-icons">more_vert</span></a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="pagination-footer">
+                        <span class="pagination-info">Showing 1 to 10 of 2,845 customers</span>
+                        <div class="pagination-controls">
+                            <a href="404page.html" class="btn-page disabled">Previous</a>
+                            <a href="404page.html" class="btn-page active">1</a>
+                            <a href="404page.html" class="btn-page">2</a>
+                            <a href="404page.html" class="btn-page">3</a>
+                            <span class="pagination-ellipsis">...</span>
+                            <a href="404page.html" class="btn-page">285</a>
+                            <a href="404page.html" class="btn-page">Next</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

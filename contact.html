@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo" data-lenis-prevent>
+                <img src="./assets/stackly-logo.webp" alt="Stackly Logo" class="logo">
+            </a>
+            <div class="nav-div">
+                <div class="nav-items" id="navMenu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="contact.html" class="nav-active">Contact</a>
+                    <div class="close-btn material-icons" id="closeMenu">close</div>
+                    <div class="mob-view">
+                        <a href="login.html" class="btn btn-icon">Login</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn has-icon btn-secondary">Login<span
+                            class="material-icons">login</span></a>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span class="material-icons">menu</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero hero-contact">
+        <div class="page-hero-content text-dark">
+            <h1 class="page-title">Let's connect.</h1>
+            <p class="page-subtitle">Whether you have a question about our materials, your recent order, or just want to
+                say hello, we are here for you.</p>
+        </div>
+    </section>
+
+    <section id="visit-us" class="visit-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Our Studio</h2>
+            </div>
+            <div class="visit-grid">
+                <div class="visit-info">
+                    <div class="contact-card" data-aos="fade-right" data-aos-delay="100">
+                        <span class="contact-icon material-icons">location_on</span>
+                        <h3>SA</h3>
+                        <address>123 Craft Lane<br>Salem District<br>Tamil NAdu, 636 109</address>
+                        <p>Monday - Friday 10AM - 6PM<br>Saturday 11AM - 5PM</p>
+                    </div>
+
+                </div>
+                <div class="visit-info">
+                    <div class="contact-card" data-aos="fade-right" data-aos-delay="100">
+                        <span class="contact-icon material-icons">location_on</span>
+                        <h3>CHE</h3>
+                        <address>456 Aavadi<br>Chennai District<br>Tamil NAdu, 600001</address>
+                        <p>Monday - Friday 10AM - 6PM<br>Saturday 11AM - 5PM</p>
+                    </div>
+
+                </div>
+                <div class="visit-info">
+                    <div class="contact-card" data-aos="fade-right" data-aos-delay="100">
+                        <span class="contact-icon material-icons">location_on</span>
+                        <h3>CBE</h3>
+                        <address>789 LMW<br>Coimbatore District<br>Tamil Nadu, 641020</address>
+                        <p>Monday - Friday 10AM - 6PM<br>Saturday 11AM - 5PM</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-form" class="contact-form-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Send Us a Message</h2>
+                <p class="section-subtitle">We'll respond within 24 hours.</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-grid">
+                    <div class="form-group" data-aos="fade-up" data-aos-delay="100">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group" data-aos="fade-up" data-aos-delay="200">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group full-width" data-aos="fade-up" data-aos-delay="300">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="order">Order Support</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width" data-aos="fade-up" data-aos-delay="400">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large" data-aos="zoom-in" data-aos-delay="500">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="faq-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>How long does shipping take?</h3>
+                        <span class="faq-toggle material-icons">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Standard shipping takes 3-5 business days within the US. International orders arrive in 7-14
+                            days. You'll receive tracking immediately upon shipment.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-right" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>What is your return policy?</h3>
+                        <span class="faq-toggle material-icons">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>30-day no-questions-asked returns. Items must be unused with tags attached. Return shipping
+                            is free for orders over $150.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Are your materials sustainable?</h3>
+                        <span class="faq-toggle material-icons">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! 100% organic/recycled materials, low-water dyeing, carbon-neutral shipping. Full
+                            transparency report available upon request.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-right" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Do you offer wholesale?</h3>
+                        <span class="faq-toggle material-icons">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We partner with select boutiques worldwide. Contact wholesale@stackly.com for account
+                            application and pricing.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-right" data-aos-delay="500">
+                    <div class="faq-question">
+                        <h3>How do I care for linen?</h3>
+                        <span class="faq-toggle material-icons">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Machine wash cold gentle cycle. Line dry or low tumble. Linen softens beautifully with each
+                            wash - no fabric softener needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Values</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="value-icon material-icons">eco</span>
+                    <h3>Sustainability</h3>
+                    <p>Earth-first materials and processes from raw fiber to final stitch.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="value-icon material-icons">build</span>
+                    <h3>Craftsmanship</h3>
+                    <p>Handmade by skilled artisans using time-honored techniques.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                    <span class="value-icon material-icons">psychology</span>
+                    <h3>Mindfulness</h3>
+                    <p>Designs that promote calm, intention, and simplicity.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+                    <span class="value-icon material-icons">groups</span>
+                    <h3>Community</h3>
+                    <p>Supporting local makers and makerspaces worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Follow Along</h2>
+                <p class="section-subtitle">Behind the scenes, new arrivals, and maker stories.</p>
+            </div>
+            <div class="social-grid">
+                <a href="404page.html" class="social-link instagram" data-aos="zoom-in" data-aos-delay="100"
+                    aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>@stacklystudio</span>
+                </a>
+                <a href="404page.html" class="social-link pinterest" data-aos="zoom-in" data-aos-delay="200"
+                    aria-label="Pinterest">
+                    <i class="fab fa-pinterest"></i>
+                    <span>Pinterest</span>
+                </a>
+                <a href="404page.html" class="social-link linkedin" data-aos="zoom-in" data-aos-delay="300"
+                    aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="404page.html" class="social-link email" data-aos="zoom-in" data-aos-delay="400"
+                    aria-label="Email Newsletter">
+                    <i class="fas fa-envelope"></i>
+                    <span>Newsletter</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="minimal-footer">
+        <div class="footer-container">
+
+            <div class="footer-newsletter" data-aos="fade-up">
+                <h2 class="newsletter-title">Stay in the loop.</h2>
+                <p class="newsletter-subtitle">Sign up for early access to new arrivals and exclusive editorial content.
+                </p>
+
+                <form class="newsletter-form" id="newsletter-form" novalidate>
+                    <div class="input-wrapper">
+                        <input type="email" id="newsletter-input" class="newsletter-input"
+                            placeholder="Your email address" required>
+                        <span id="newsletter-feedback" class="form-feedback"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-navigation">
+                <div class="footer-logo" data-aos="fade-down" data-aos-delay="200">
+                    <img src="./assets/stackly-logo.webp" alt="logo" class="logo">
+                    <p style="margin-top: 10px; text-indent: 20px; color: #5b5858;">Mindfully sourced essentials for
+                        your home and wardrobe.</p>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="300">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="400">
+                    <h4 class="footer-heading">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">All Products</a></li>
+                        <li><a href="404page.html">Living</a></li>
+                        <li><a href="404page.html">Apparel</a></li>
+                        <li><a href="404page.html">Ceramics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="500">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">FAQ & Contact</a></li>
+                        <li><a href="404page.html">Shipping & Returns</a></li>
+                        <li><a href="404page.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span class="copyright">© 2026 Stackly. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="404page.html"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+
+</body>
+
+</html>

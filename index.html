@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/stackly-logo.webp" alt="Logo" class="logo">
+            </a>
+            <div class="nav-div">
+                <div class="nav-items" id="navMenu" data-lenis-prevent>
+                    <a href="index.html" class="nav-active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="contact.html">Contact</a>
+                    <div class="close-btn material-icons" id="closeMenu">close</div>
+                    <div class="mob-view">
+                        <a href="login.html" class="btn btn-icon">Login</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn has-icon btn-secondary">Login<span
+                            class="material-icons">login</span></a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span class="material-icons">menu</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="hero-section">
+        <div class="hero-container">
+
+            <div class="hero-content">
+                <div class="reveal-wrapper">
+                    <span id="dynamic-badge" class="hero-badge animate-target">Curated Collection</span>
+                </div>
+
+                <div class="reveal-wrapper">
+                    <h1 id="dynamic-title" class="hero-title animate-target">Earthy<br>Essentials.</h1>
+                </div>
+
+                <div class="reveal-wrapper">
+                    <p id="dynamic-subtitle" class="hero-subtitle animate-target">
+                        Discover our new line of sustainably crafted staples, designed to breathe with you and elevate
+                        your everyday space.
+                    </p>
+                </div>
+
+                <div class="reveal-wrapper">
+                    <div class="hero-actions animate-target">
+                        <a href="404page.html" class="btn btn-primary">Shop the Collection</a>
+                    </div>
+                </div>
+
+                <div class="hero-controls">
+                    <button id="btn-prev" class="btn-icon" aria-label="Previous">
+                        <span class="material-icons">west</span>
+                    </button>
+                    <span class="slide-counter"><span id="current-slide">1</span> / 3</span>
+                    <button id="btn-next" class="btn-icon" aria-label="Next">
+                        <span class="material-icons">east</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div id="dynamic-mask" class="image-mask animate-target-mask">
+                    <img id="dynamic-image" src="./assets/hero.webp" alt="Earthy essentials"
+                        class="hero-image animate-target-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="trust-banner">
+        <div class="trust-container">
+            <div class="trust-item" data-aos="fade-up" data-aos-delay="200">
+                <span class="material-icons trust-icon">local_shipping</span>
+                <h4 class="trust-title">Complimentary Shipping</h4>
+                <p class="trust-desc">On all orders over $150.</p>
+            </div>
+            <div class="trust-item" data-aos="fade-up" data-aos-delay="300">
+                <span class="material-icons trust-icon">eco</span>
+                <h4 class="trust-title">Mindfully Sourced</h4>
+                <p class="trust-desc">Organic and recycled materials.</p>
+            </div>
+            <div class="trust-item" data-aos="fade-up" data-aos-delay="400">
+                <span class="material-icons trust-icon">keyboard_return</span>
+                <h4 class="trust-title">30-Day Returns</h4>
+                <p class="trust-desc">No-questions-asked policy.</p>
+            </div>
+        </div>
+    </section>
+    <section class="ethos-section container">
+        <div class="ethos-grid">
+            <div class="ethos-content" data-aos="fade-right" data-aos-duration="1000">
+                <span class="eyebrow-text">Our Philosophy</span>
+                <h2 class="section-title">Designed for longevity, not the landfill.</h2>
+                <p class="ethos-desc">
+                    We believe the objects you bring into your home should ground you. That is why we bypass modern
+                    manufacturing shortcuts to bring you generational craftsmanship, using only ethically sourced,
+                    natural materials.
+                </p>
+                <a href="about.html" class="link-forward ethos-link">
+                    Read our story <span class="material-icons">east</span>
+                </a>
+            </div>
+
+            <div class="ethos-visual" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
+                <div class="ethos-image-wrapper">
+                    <img src="./assets/featured1.webp" alt="Craftsman working with clay" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="featured-collection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Arrivals</h2>
+                <a href="404page.html" class="link-forward">
+                    Shop All <span class="material-icons">east</span>
+                </a>
+            </div>
+
+            <div class="product-grid">
+
+                <a href="404page.html" class="product-card" data-aos="flip-up">
+                    <div class="product-image-wrapper">
+                        <span class="product-badge badge-accent">New</span>
+
+                        <img src="./assets/featured1.webp" alt="Linen Lounge Shirt" class="img-primary" loading="lazy">
+                        <img src="./assets/featured11.webp" alt="Linen Lounge Shirt Detail" class="img-secondary"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <h3 class="product-name">Linen Lounge Shirt</h3>
+                        <span class="product-price">$85.00</span>
+                    </div>
+                </a>
+
+                <a href="404page.html" class="product-card" data-aos="flip-down">
+                    <div class="product-image-wrapper">
+                        <img src="./assets/featured2.webp" alt="Ceramic Pour-Over" class="img-primary" loading="lazy">
+                        <img src="./assets/featured22.webp" alt="Ceramic Pour-Over Detail" class="img-secondary"
+                            loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ceramic Pour-Over Set</h3>
+                        <span class="product-price">$110.00</span>
+                    </div>
+                </a>
+
+                <a href="404page.html" class="product-card" data-aos="flip-up">
+                    <div class="product-image-wrapper">
+                        <img src="./assets/featured3.webp" alt="Canvas Tote" class="img-primary" loading="lazy">
+                        <img src="./assets/featured33.webp" alt="Canvas Tote Detail" class="img-secondary"
+                            loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Heavyweight Canvas Tote</h3>
+                        <span class="product-price">$45.00</span>
+                    </div>
+                </a>
+
+                <a href="404page.html" class="product-card" data-aos="flip-up">
+                    <div class="product-image-wrapper">
+                        <span class="product-badge">Almost Gone</span>
+                        <img src="./assets/featured4.webp" alt="Organic Cotton Throw" class="img-primary"
+                            loading="lazy">
+                        <img src="./assets/featured44.webp" alt="Organic Cotton Throw Detail" class="img-secondary"
+                            loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Organic Cotton Throw</h3>
+                        <span class="product-price">$130.00</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="lookbook-section">
+        <div class="lookbook-header">
+            <h2 class="section-title">Shop the Look</h2>
+        </div>
+        <div class="lookbook-wrapper">
+            <img src="./assets/hotspot.webp" alt="Living room set" class="lookbook-img" data-aos="fade-up">
+
+            <div class="hotspot" style="top: 45%; left: 30%;">
+                <button class="hotspot-dot" aria-label="View Linen Sofa"></button>
+                <div class="hotspot-card">
+                    <span class="hotspot-name">Washed Linen Sofa</span>
+                    <span class="hotspot-price">$1,200</span>
+                    <a href="404page.html" class="btn btn-primary btn-ghost">View</a>
+                </div>
+            </div>
+
+            <div class="hotspot" style="top: 70%; left: 65%;">
+                <button class="hotspot-dot" aria-label="View Oak Table"></button>
+                <div class="hotspot-card">
+                    <span class="hotspot-name">Solid Oak Table</span>
+                    <span class="hotspot-price">$450</span>
+                    <a href="404page.html" class="btn btn-primary btn-ghost">View</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="category-bento">
+        <div class="bento-container">
+
+            <a href="404page.html" class="bento-item bento-large">
+                <img src="./assets/catergory1.webp" alt="Living room essentials">
+                <div class="bento-overlay">
+                    <h3 class="bento-title">Living</h3>
+                    <span class="bento-link">Shop Space</span>
+                </div>
+            </a>
+
+            <a href="404page.html" class="bento-item">
+                <img src="./assets/catergory2.webp" alt="Apparel collection">
+                <div class="bento-overlay">
+                    <h3 class="bento-title">Apparel</h3>
+                    <span class="bento-link">Shop Wear</span>
+                </div>
+            </a>
+
+            <a href="404page.html" class="bento-item">
+                <img src="./assets/catergory3.webp" alt="Ceramics">
+                <div class="bento-overlay">
+                    <h3 class="bento-title">Ceramics</h3>
+                    <span class="bento-link">Shop Dining</span>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section class="journal-section container">
+        <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+            <h2 class="section-title">The Journal</h2>
+            <a href="404page.html" class="link-forward">
+                Read All <span class="material-icons">east</span>
+            </a>
+        </div>
+
+        <div class="journal-grid">
+            <a href="404page.html" class="journal-card" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="0">
+                <div class="journal-image-wrapper">
+                    <img src="./assets/featured3.webp" alt="Ceramic care">
+                </div>
+                <div class="journal-info">
+                    <span class="journal-category">Care Guides</span>
+                    <h3 class="journal-title">How to care for your raw ceramics.</h3>
+                    <span class="journal-date">Apr 02, 2026</span>
+                </div>
+            </a>
+
+            <a href="404page.html" class="journal-card" data-aos="fade-up" data-aos-duration="1000"
+                data-aos-delay="150">
+                <div class="journal-image-wrapper">
+                    <img src="./assets/featured4.webp" alt="Linen clothing">
+                </div>
+                <div class="journal-info">
+                    <span class="journal-category">Materials</span>
+                    <h3 class="journal-title">Why European flax linen gets better with age.</h3>
+                    <span class="journal-date">Mar 28, 2026</span>
+                </div>
+            </a>
+
+            <a href="404page.html" class="journal-card" data-aos="fade-up" data-aos-duration="1000"
+                data-aos-delay="300">
+                <div class="journal-image-wrapper">
+                    <img src="./assets/featured2.webp" alt="Slow living interior">
+                </div>
+                <div class="journal-info">
+                    <span class="journal-category">Lifestyle</span>
+                    <h3 class="journal-title">Designing a space that promotes slow living.</h3>
+                    <span class="journal-date">Mar 15, 2026</span>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Customers Say</h2>
+            </div>
+            <div class="testimonials-carousel">
+                <div class="carousel-slides">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <blockquote>"Transformed my living space into something truly special. The quality and
+                                attention to detail is unmatched."</blockquote>
+                            <div class="testimonial-author">
+                                <div class="stars">★★★★★</div>
+                                <div class="author-info">
+                                    <h4>Emma R.</h4>
+                                    <span>Interior Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <blockquote>"Exceeded all expectations. Sustainable materials with luxury feel – perfect
+                                balance."</blockquote>
+                            <div class="testimonial-author">
+                                <div class="stars">★★★★★</div>
+                                <div class="author-info">
+                                    <h4>Michael T.</h4>
+                                    <span>Architect</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <blockquote>"Everyday essentials that feel anything but ordinary. Simple, beautiful,
+                                timeless."</blockquote>
+                            <div class="testimonial-author">
+                                <div class="stars">★★★★★</div>
+                                <div class="author-info">
+                                    <h4>Sarah L.</h4>
+                                    <span>Homemaker</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <blockquote>"Sustainable luxury at its best. Pieces I'll cherish for years to come."
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="stars">★★★★★</div>
+                                <div class="author-info">
+                                    <h4>David K.</h4>
+                                    <span>Entrepreneur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <blockquote>"Best purchase of the year. Effortless style that elevates any space."
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="stars">★★★★★</div>
+                                <div class="author-info">
+                                    <h4>Lisa M.</h4>
+                                    <span>Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button class="nav-btn prev" aria-label="Previous testimonial">
+                        <span class="material-icons">west</span>
+                    </button>
+                    <div class="nav-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                        <span class="dot" data-slide="4"></span>
+                    </div>
+                    <button class="nav-btn next" aria-label="Next testimonial">
+                        <span class="material-icons">east</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="social-proof container">
+
+        <div class="social-header">
+            <h2 class="social-title">Join the Community</h2>
+            <a class="social-link">Community Posts</a>
+        </div>
+
+        <div class="social-grid">
+            <a href="404page.html" class="social-item" data-aos="fade-down" data-aos-delay="200">
+                <img src="./assets/hero.webp" alt="Community post 1" loading="lazy">
+                <div class="social-overlay">
+                    <span class="material-icons">favorite</span>
+                </div>
+            </a>
+            <a href="404page.html" class="social-item" data-aos="fade-down" data-aos-delay="300">
+                <img src="./assets/featured4.webp" alt="Community post 2" loading="lazy">
+                <div class="social-overlay">
+                    <span class="material-icons">favorite</span>
+                </div>
+            </a>
+            <a href="404page.html" class="social-item" data-aos="fade-down" data-aos-delay="400">
+                <img src="./assets/social.webp" alt="Community post 3" loading="lazy">
+                <div class="social-overlay">
+                    <span class="material-icons">favorite</span>
+                </div>
+            </a>
+            <a href="404page.html" class="social-item" data-aos="fade-down" data-aos-delay="500">
+                <img src="./assets/featured22.webp" alt="Community post 4" loading="lazy">
+                <div class="social-overlay">
+                    <span class="material-icons">favorite</span>
+                </div>
+            </a>
+        </div>
+    </section>
+    <footer class="minimal-footer">
+        <div class="footer-container">
+
+            <div class="footer-newsletter" data-aos="fade-up">
+                <h2 class="newsletter-title">Stay in the loop.</h2>
+                <p class="newsletter-subtitle">Sign up for early access to new arrivals and exclusive editorial content.
+                </p>
+
+                <form class="newsletter-form" id="newsletter-form" novalidate>
+                    <div class="input-wrapper">
+                        <input type="email" id="newsletter-input" class="newsletter-input"
+                            placeholder="Your email address" required>
+                        <span id="newsletter-feedback" class="form-feedback"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-navigation">
+                <div class="footer-logo" data-aos="fade-down" data-aos-delay="200">
+                    <img src="./assets/stackly-logo.webp" alt="logo" class="logo">
+                    <p style="margin-top: 10px; text-indent: 20px; color: #5b5858;">Mindfully sourced essentials for
+                        your home and wardrobe.</p>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="300">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="400">
+                    <h4 class="footer-heading">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">All Products</a></li>
+                        <li><a href="404page.html">Living</a></li>
+                        <li><a href="404page.html">Apparel</a></li>
+                        <li><a href="404page.html">Ceramics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="500">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">FAQ & Contact</a></li>
+                        <li><a href="404page.html">Shipping & Returns</a></li>
+                        <li><a href="404page.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span class="copyright">© 2026 Stackly. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="404page.html"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = [
+                {
+                    badge: "Curated Collection",
+                    title: "Earthy<br>Essentials.",
+                    subtitle: "Discover our new line of sustainably crafted staples, designed to breathe with you.",
+                    image: "./assets/hero2.webp",
+                    alt: "Minimal clothing rack"
+                },
+                {
+                    badge: "New Arrivals",
+                    title: "Silent<br>Silhouettes.",
+                    subtitle: "Unstructured forms and muted tones that blend seamlessly into your daily rhythm.",
+                    image: "./assets/hero3.webp",
+                    alt: "Model wearing muted tones"
+                },
+                {
+                    badge: "The Home Edit",
+                    title: "Mindful<br>Spaces.",
+                    subtitle: "Ceramics and linens to ground your living space and invite calm into the home.",
+                    image: "./assets/hero4.webp",
+                    alt: "Minimal living space"
+                }
+            ];
+
+            let currentIndex = 0;
+
+            const elBadge = document.getElementById('dynamic-badge');
+            const elTitle = document.getElementById('dynamic-title');
+            const elSubtitle = document.getElementById('dynamic-subtitle');
+            const elImage = document.getElementById('dynamic-image');
+            const elMask = document.getElementById('dynamic-mask');
+            const elActions = document.querySelector('.hero-actions');
+            const elCounter = document.getElementById('current-slide');
+
+            const btnNext = document.getElementById('btn-next');
+            const btnPrev = document.getElementById('btn-prev');
+            const animatedText = [elBadge, elTitle, elSubtitle, elActions];
+            const animatedVisuals = [elMask, elImage];
+            function updateSlide(index) {
+                const slide = slides[index];
+                [...animatedText, ...animatedVisuals].forEach(el => el.classList.remove('is-animating'));
+
+                void elBadge.offsetWidth;
+
+                elBadge.innerHTML = slide.badge;
+                elTitle.innerHTML = slide.title;
+                elSubtitle.innerHTML = slide.subtitle;
+                elImage.src = slide.image;
+                elImage.alt = slide.alt;
+                elCounter.innerText = index + 1;
+
+                [...animatedText, ...animatedVisuals].forEach(el => el.classList.add('is-animating'));
+            }
+
+            btnNext.addEventListener('click', () => {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateSlide(currentIndex);
+            });
+
+            btnPrev.addEventListener('click', () => {
+                currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+                updateSlide(currentIndex);
+            });
+
+            updateSlide(0);
+        });
+    </script>
+</body>
+
+</html>

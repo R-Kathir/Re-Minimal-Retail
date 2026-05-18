@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="shop.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/stackly-logo.webp" alt="Stackly Logo" class="logo">
+            </a>
+            <div class="nav-div">
+                <div class="nav-items" id="navMenu" data-lenis-prevent>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html" class="nav-active">Shop</a>
+                    <a href="contact.html">Contact</a>
+                    <div class="close-btn material-icons" id="closeMenu">close</div>
+                    <div class="mob-view">
+                        <a href="login.html" class="btn btn-icon">Login</a>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn has-icon btn-secondary">Login<span
+                            class="material-icons">login</span></a>
+
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span class="material-icons">menu</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero hero-shop">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1 class="page-title">All Collections</h1>
+            <p class="page-subtitle">Mindfully crafted pieces for your home and wardrobe.</p>
+        </div>
+    </section>
+
+    <section class="shop-main" id="shop-main">
+        <div class="container">
+            <aside class="shop-sidebar" data-aos="fade-down">
+                <div class="filter-group">
+                    <h3 class="filter-title">Categories</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox" value="all" checked> All</label></li>
+                        <li><label><input type="checkbox" value="apparel"> Apparel (8)</label></li>
+                        <li><label><input type="checkbox" value="home"> Home (6)</label></li>
+                        <li><label><input type="checkbox" value="ceramics"> Ceramics (4)</label></li>
+                        <li><label><input type="checkbox" value="accessories"> Accessories (3)</label></li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Price Range</h3>
+                    <div class="price-slider">
+                        <input type="range" id="priceMin" min="20" max="300" value="20">
+                        <input type="range" id="priceMax" min="20" max="300" value="300">
+                        <div class="price-display">
+                            $<span id="minPrice">20</span> - $<span id="maxPrice">300</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Sort By</h3>
+                    <select id="sortSelect">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name A-Z</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary full-width" id="clearFilters">Clear All</button>
+            </aside>
+
+            <main class="shop-content">
+                <div class="shop-header" data-aos="fade-up">
+                    <div class="shop-stats">
+                        <h2 class="section-title" id="productCount">24 Products</h2>
+                    </div>
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" placeholder="Search products..." data-aos="flip-up">
+                        <span class="material-icons">search</span>
+                    </div>
+                    <a href="#" class="btn has-icon btn-primary cart-btn" id="cartBtn">
+                        <span class="material-icons">shopping_cart</span>
+                        <!-- <span class="cart-count" id="cartCount">0</span> -->
+                    </a>
+                </div>
+
+                <div class="products-grid" id="productsGrid" data-aos="fade-up">
+                </div>
+
+                <div class="pagination" id="pagination" data-aos="fade-up">
+                    <button class="page-btn" data-page="prev"><span class="material-icons">chevron_left</span></button>
+                    <span class="page-info">
+                        <span id="currentPage">1</span> / <span id="totalPages">1</span>
+                    </span>
+                    <button class="page-btn" data-page="next"><span class="material-icons">chevron_right</span></button>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <div class="modal" id="quickViewModal" data-lenis-prevent>
+        <div class="modal-content">
+            <span class="modal-close material-icons">close</span>
+            <div class="product-modal-grid">
+                <div class="modal-images">
+                    <img id="modalMainImg" src="" alt="">
+                    <div class="thumbnail-grid" id="modalThumbs"></div>
+                </div>
+                <div class="modal-details">
+                    <h2 id="modalTitle"></h2>
+                    <div class="price-group" id="modalPrice"></div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span id="modalReviews">(12)</span>
+                    </div>
+                    <p id="modalDesc"></p>
+                    <div class="quantity-selector">
+                        <label>Qty:</label>
+                        <div class="quantity-controls">
+                            <button class="qty-btn" id="qtyMinus">-</button>
+                            <input type="number" id="modalQty" value="1" min="1">
+                            <button class="qty-btn" id="qtyPlus">+</button>
+                        </div>
+                    </div>
+                    <a href="404page.html" class="btn btn-primary full-width" id="addToCartModal">Add to Cart</a>
+                    <a href="404page.html" class="btn btn-secondary full-width" id="buyNow">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Shopping Cart <span id="cartTotalItems">(0)</span></h3>
+            <span class="cart-close material-icons">close</span>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total: $<span id="cartTotalPrice">0</span></span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+    <footer class="minimal-footer">
+        <div class="footer-container">
+
+            <div class="footer-newsletter" data-aos="fade-up">
+                <h2 class="newsletter-title">Stay in the loop.</h2>
+                <p class="newsletter-subtitle">Sign up for early access to new arrivals and exclusive editorial content.
+                </p>
+
+                <form class="newsletter-form" id="newsletter-form" novalidate>
+                    <div class="input-wrapper">
+                        <input type="email" id="newsletter-input" class="newsletter-input"
+                            placeholder="Your email address" required>
+                        <span id="newsletter-feedback" class="form-feedback"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-navigation">
+                <div class="footer-logo" data-aos="fade-down" data-aos-delay="200">
+                    <img src="./assets/stackly-logo.webp" alt="logo" class="logo">
+                    <p style="margin-top: 10px; text-indent: 20px; color: #5b5858;">Mindfully sourced essentials for
+                        your home and wardrobe.</p>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="300">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="400">
+                    <h4 class="footer-heading">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">All Products</a></li>
+                        <li><a href="404page.html">Living</a></li>
+                        <li><a href="404page.html">Apparel</a></li>
+                        <li><a href="404page.html">Ceramics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column" data-aos="fade-down" data-aos-delay="500">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="404page.html">FAQ & Contact</a></li>
+                        <li><a href="404page.html">Shipping & Returns</a></li>
+                        <li><a href="404page.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span class="copyright">© 2026 Stackly. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="404page.html"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="404page.html"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Page - Minimal Retail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <style>
+        .error-page {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--color-bg-base, #F4F6F8);
+            overflow: hidden;
+        }
+
+        .error-bg-image {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(148, 163, 184, 0.1) 0%, transparent 60%);
+            z-index: 1;
+        }
+
+        .error-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 600px;
+            padding: 0 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .error-code {
+            font-family: var(--font-heading);
+            font-size: clamp(8rem, 20vw, 15rem);
+            font-weight: 300;
+            line-height: 1;
+            margin: 0;
+            color: var(--color-accent, #7eb3f7);
+            text-shadow: 0 4px 24px rgba(0, 0, 0, 0.03);
+            letter-spacing: -0.05em;
+        }
+
+        .error-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            font-weight: 400;
+            color: var(--color-text-primary, #334155);
+            margin: -1rem 0 1.5rem 0;
+        }
+
+        .error-desc {
+            font-size: 1.125rem;
+            line-height: 1.6;
+            color: var(--color-text-muted, #64748B);
+            margin-bottom: 2.5rem;
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        @media (max-width: 600px) {
+            .error-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .error-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+    <main class="error-page">
+        <div class="error-container">
+            <div class="error-bg-image"></div>
+
+            <div class="error-content animate-404">
+                <span class="eyebrow-text">Page Not Found</span>
+                <h1 class="error-code">404</h1>
+                <h2 class="error-title">You've wandered off the path.</h2>
+                <p class="error-desc">
+                    The page you are looking for might have been moved, renamed, or perhaps it never existed at all.
+                    Let's get you back home.
+                </p>
+
+                <div class="error-actions">
+                    <a href="index.html" class="btn btn-primary">Return Home</a>
+                    <button onclick="history.back()" class="btn btn-secondary">Go Back</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
